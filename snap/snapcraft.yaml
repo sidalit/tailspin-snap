@@ -53,6 +53,8 @@ apps:
       - home
       - removable-media
       - log-observe
+    environment:
+      XDG_CONFIG_HOME: $SNAP_USER_DATA/.config
 
 parts:
   tailspin:
