@@ -61,7 +61,7 @@ parts:
     plugin: rust
     source: https://github.com/bensadeh/tailspin.git
     source-tag: $SNAPCRAFT_PROJECT_VERSION
-    rust-channel: '1.93.0'
+    rust-channel: stable
     rust-ignore-toolchain-file: true
     build-packages:
       - build-essential
